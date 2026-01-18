@@ -1,0 +1,17 @@
+.title{
+    text-align: center;
+    font-size: 2rem;
+    margin:0%;
+    padding:20px;
+
+}
+.link{
+    a {
+        color: rgb(255, 255, 255);
+        font-size: 4rem;
+        text-decoration: none;
+    }
+    font-size: large;
+    text-align: center;
+
+}
