@@ -58,13 +58,31 @@ function draw() {
 
     ballMotion.y = ballMotion.y - ballMotion.speedY;
     ballMotion.x = ballMotion.x - ballMotion.speedX;
+    
+    if (ballMotion.y <-20){
+      ballMotion.speedY = random(-4,-9);
+    }
+       ballMotion.y = ballMotion.y - ballMotion.speedY;
+    
+    if (ballMotion.x >width ){
+       ballMotion.speedX = random(4,8)
+    }
+    ballMotion.x = ballMotion.x-ballMotion.speedX;
+    
+    //  ballMotion.y = ballMotion.y - 1 * 1.05;
+    // ballMotion.x = ballMotion.x - 1 * 1.05;
+    // ballMotion.i = ballMotion.i - ballMotion.sizeI;
+    
+    if (ballMotion.y > height || ballMotion.x < -20) {
+      balls.splice(i, 1);
+    }
 
     //  ballMotion.y = ballMotion.y - 1 * 1.05;
     // ballMotion.x = ballMotion.x - 1 * 1.05;
     // ballMotion.i = ballMotion.i - ballMotion.sizeI;
 
-    if (ballMotion.y < -20 || ballMotion.x > windowWidth) {
-      balls.splice(i, 1);
-    }
+    // if (ballMotion.y < -20 || ballMotion.x > windowWidth) {
+    //   balls.splice(i, 1);
+    // }
   }
 }

@@ -1,17 +1,56 @@
-.title{
+.title {
     text-align: center;
     font-size: 2rem;
-    margin:0%;
-    padding:20px;
+    margin: 0%;
+    padding: 20px;
 
 }
-.link{
+
+.link {
     a {
         color: rgb(255, 255, 255);
         font-size: 4rem;
         text-decoration: none;
     }
+
     font-size: large;
     text-align: center;
 
+}
+
+.emoji {
+    display: block;
+    text-align: center;
+    font-size: 2rem;
+    margin: 0%;
+    
+    animation: emoji 0.5s ease-in-out infinite alternate;
+}
+
+@keyframes emoji {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-10px);
+    }
+}
+
+.balloon{
+     display: block;
+    text-align: center;
+    font-size: 6rem;
+    margin: 0%;
+    
+    animation: balloon 0.3s ease-in-out infinite alternate;
+}
+@keyframes balloon {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-10px);
+    }
 }
